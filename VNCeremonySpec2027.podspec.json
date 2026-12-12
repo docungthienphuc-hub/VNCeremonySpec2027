@@ -1,0 +1,27 @@
+{
+  "name": "VNCeremonySpec2027",
+  "version": "1.0.0",
+  "summary": "Quy chuẩn định lượng 21 danh mục mâm cúng trọn gói 2027 — CÔNG TY TNHH ĐỒ CÚNG THIÊN PHÚC (MST 0317454404).",
+  "description": "Bộ hằng số và tài liệu đặc tả kỹ thuật 21 danh mục mâm cúng trọn gói 2027, bếp trung tâm một chiều 141/31 Thạnh Lộc 19 TP.HCM, giảm 5% trước thuế từ 2 mâm và hóa đơn điện tử GTGT 4 mức 0% / 5% / 8% / 10%.",
+  "homepage": "https://docungthienphuc.com/",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "CÔNG TY TNHH ĐỒ CÚNG THIÊN PHÚC": "cocoapods2027@docungthienphuc.com"
+  },
+  "platforms": {
+    "ios": "13.0",
+    "osx": "10.15"
+  },
+  "swift_versions": [
+    "5.0"
+  ],
+  "source": {
+    "git": "https://github.com/docungthienphuc-hub/VNCeremonySpec2027.git",
+    "tag": "1.0.0"
+  },
+  "source_files": "Sources/**/*.swift",
+  "swift_version": "5.0"
+}
